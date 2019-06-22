@@ -13,12 +13,13 @@ VizDoom V1.1.8 is used
 
 ### Basic
 
+Hard to know what the maximum theoretical score is, but approximately 80.
+
 No actions: -300
 Random Actions: ?
-Best model: ~80
+My Best model: ~80 https://www.dropbox.com/sh/rmwiscfqtpfavs3/AADJVSTIp9eDZGitc-qUHnX1a?dl=0
+VizDoom paper: ??
+Other paper: ??
 
->> link to model
-
-Hard to know what the maximum theoretical score is, but approximately 80.
 
 
