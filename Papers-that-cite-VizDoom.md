@@ -1,5 +1,6 @@
-Taken from google scholar (https://scholar.google.com.au/scholar?cites=4101579648300742816&as_sdt=2005&sciodt=0,5&hl=en) June 2019
+Up to "[PDF] Supplementary Material for VRGym: A Virtual Testbed for Physical and Interactive AI" (page 4)
 
+Papers found on [Google Scholar](https://scholar.google.com.au/scholarcites=4101579648300742816&as_sdt=2005&sciodt=0,5&hl=en) on June 2019.
 
 # Common Scenarios
 
@@ -8,6 +9,8 @@ Taken from google scholar (https://scholar.google.com.au/scholar?cites=410157964
 # Important Papers
 
 ## Learning to Act by Predicting the Future
+
+This has results on find my way home I think?
 
 ## [[2018] Scaling Tangled Program Graphs to Visual Reinforcement Learning in ViZDoom](https://link.springer.com/chapter/10.1007%2F978-3-319-77553-1_9)
 
@@ -66,20 +69,12 @@ Appears to get a score of approximately 13 after 3 million steps
 ### Defend the Line
 Appears to get a score of approximately 23 after 3 million steps
 
-No definition of what an epoch is?
-
-## [2019] Graph Attention Memory for Visual Navigation
-
-Custom maze
-
 ## [2019] Does Computer Vision Matter for Action?
 
 ### Battle
 30-35 frags, depending on input.
 
-## [2019] Do Autonomous Agents Benefit from Hearing?
-
-## [2018] Learning to Navigate in Visual Environments (https://escholarship.org/dist/wJD5zTgC2vrImRR/dist/prd/content/qt9178b2q6/qt9178b2q6.pdf?t=ppg4mc)
+## [[2018] Learning to Navigate in Visual Environments](https://escholarship.org/dist/wJD5zTgC2vrImRR/dist/prd/content/qt9178b2q6/qt9178b2q6.pdf?t=ppg4mc)
 
 ### MyWayHome
 Takes around 3m steps to get to a score of 0.95
@@ -113,8 +108,6 @@ Trained on 2m steps.
 |TRPO| 750 |
 |ARM| 650 |
 
-
-
 # Not comparable
 
 ## Reinforced Imitation in Heterogeneous Action Space
@@ -122,8 +115,11 @@ Trained on 2m steps.
 Used mywayhome with 100% sucess and ~300 steps to the goal.
 Trained on "dense" rewards, not sure what this is.
 
-
 # Custom Maps
+
+## [2019] Graph Attention Memory for Visual Navigation
+
+## [2019] Do Autonomous Agents Benefit from Hearing?
 
 ## [2019] From Video Game to Real Robot: The Transfer between Action Spaces
 
@@ -137,8 +133,6 @@ Trained on "dense" rewards, not sure what this is.
 deathmatch
 
 
-
 # Papers That I could not access
 
 ## [2019] Robot Simulation and Reinforcement Learning Training Platform Based on Distributed Architecture
-
