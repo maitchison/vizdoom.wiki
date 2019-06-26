@@ -9,12 +9,10 @@ Taken from google scholar (https://scholar.google.com.au/scholar?cites=410157964
 
 ## Learning to Act by Predicting the Future
 
-## [2018] Scaling Tangled Program Graphs to Visual Reinforcement Learning in ViZDoom
-
-https://link.springer.com/chapter/10.1007%2F978-3-319-77553-1_9
+## [[2018] Scaling Tangled Program Graphs to Visual Reinforcement Learning in ViZDoom](https://link.springer.com/chapter/10.1007%2F978-3-319-77553-1_9)
 
 Downsampled to 42x32
-Reports on human numbers too.
+Reports on human performance too.
 
 |task|Multi (Median) |Multi (Q3)| Single (Median)| Single (Q3) |Human|
 |----|------|--|------|--|-----|
@@ -31,13 +29,16 @@ Reports on human numbers too.
 
 Best multi-task agent and best single-task agent vs. Human. In all cases, larger scores are better. Performance reflects game score over 200 test games for each scenario for each agent (1st, 2nd, 3rd quartile performance). The human score reflects a single best play by an experienced player. 
 
-...
+## [[2017] Curiosity-driven Exploration by Self-supervised Prediction](https://pathak22.github.io/noreward-rl/resources/icml17.pdf)
 
-## [2017] Curiosity-driven Exploration by Self-supervised Prediction
+### MyWayHome
 
-The full paper is here: https://pathak22.github.io/noreward-rl/resources/icml17.pdf
+This essentially solves the problem.
 
-Seems to claim 1.00 for find my way home?
+|Algorithm|Score|
+|---------|-----|
+|ICM|1.0|
+|A3C|0.0|
 
 ## [2017] EX2: Exploration with Exemplar Models for Deep Reinforcement Learning
 https://arxiv.org/pdf/1703.01260.pdf
