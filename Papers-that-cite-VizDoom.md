@@ -14,11 +14,10 @@ Taken from google scholar (https://scholar.google.com.au/scholar?cites=410157964
 https://link.springer.com/chapter/10.1007%2F978-3-319-77553-1_9
 
 Downsampled to 42x32
-Reports on human numbers too
+Reports on human numbers too.
 
-----------------------------
-|task|Median|Q3|Median|Q3|Human|
-----------------------------
+|task|Multi (Median) |Multi (Q3)| Single (Median)| Single (Q3) |Human|
+|----|------|--|------|--|-----|
 |Basic|63|68|76.57|79|76|
 |Deadly Corridor|393.5|508.8|470.7|653.08|2280|
 |Defend the Centre|11|12|10|12|16|
@@ -30,7 +29,28 @@ Reports on human numbers too
 |Health Circle|73|88|110.5|143.25|848|
 |Circle Strafing|24|35|23|29|632|
 
+Best multi-task agent and best single-task agent vs. Human. In all cases, larger scores are better. Performance reflects game score over 200 test games for each scenario for each agent (1st, 2nd, 3rd quartile performance). The human score reflects a single best play by an experienced player. 
+
 ...
+
+## [2017] Curiosity-driven Exploration by Self-supervised Prediction
+
+The full paper is here: https://pathak22.github.io/noreward-rl/resources/icml17.pdf
+
+Seems to claim 1.00 for find my way home?
+
+## [2017] EX2: Exploration with Exemplar Models for Deep Reinforcement Learning
+https://arxiv.org/pdf/1703.01260.pdf
+
+### MyWayHome
+|Algorithm|Score|
+|---------|-----|
+|K-Ex.(ours)|0.740|
+|Amor.(ours)|0.788|
+|VIME|0.443|
+|TRPO|0.250|
+|Hashing|0.331|
+|KDE|0.195|
 
 # Additional Papers
 
@@ -58,26 +78,19 @@ Custom maze
 
 ## [2019] Do Autonomous Agents Benefit from Hearing?
 
-Custom scenario
+Custom Maps
 
 ## [2019] From Video Game to Real Robot: The Transfer between Action Spaces
 
-Custom map
-
-## [2016] Openai gym
-No results
-
-## [2017] Target-driven visual navigation in indoor scenes using deep reinforcement learning
-No results
-
 ## [2017] Curiosity-driven exploration by self-supervised prediction
-Custom map
 
-## [2017] Deep reinforcement learning: An overview
-No results
+Death Match
+
+## [2019] A Model of External Memory for Navigation in Partially Observable Visual Reinforcement Learning Tasks
 
 ## [2017] Playing FPS games with deep reinforcement learning
 deathmatch
+
 
 
 # Papers That I could not access
