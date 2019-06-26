@@ -8,9 +8,30 @@ Papers found on [Google Scholar](https://scholar.google.com.au/scholarcites=4101
 
 # Important Papers
 
-## Learning to Act by Predicting the Future
+## [Learning to Act by Predicting the Future](https://arxiv.org/abs/1611.01779)
 
-This has results on find my way home I think?
+Uses final heath as the score.
+All models trained for 50m steps except DSR which is ~10m
+
+### Health Gathering (basic)
+
+| Algorithm | Score |
+|-----------|-------|
+| DQN | 89.1 |
+| A3C | 97.5 |
+| DSR | 4.6 |
+| DFP | 97.7 |
+
+### Health Gathering Supreme
+
+| Algorithm | Score |
+|-----------|-------|
+| DQN | 25.4 |
+| A3C | 59.3 |
+| DSR | - |
+| DFP | 84.1 |
+
+
 
 ## [[2018] Scaling Tangled Program Graphs to Visual Reinforcement Learning in ViZDoom](https://link.springer.com/chapter/10.1007%2F978-3-319-77553-1_9)
 
@@ -112,7 +133,7 @@ Trained on 2m steps.
 
 ## Reinforced Imitation in Heterogeneous Action Space
 
-Used mywayhome with 100% sucess and ~300 steps to the goal.
+Used mywayhome with 100% success and ~300 steps to the goal.
 Trained on "dense" rewards, not sure what this is.
 
 # Custom Maps
