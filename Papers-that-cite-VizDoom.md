@@ -79,13 +79,57 @@ Custom maze
 
 ## [2019] Do Autonomous Agents Benefit from Hearing?
 
-Custom Maps
+## [2018] Learning to Navigate in Visual Environments (https://escholarship.org/dist/wJD5zTgC2vrImRR/dist/prd/content/qt9178b2q6/qt9178b2q6.pdf?t=ppg4mc)
+
+### MyWayHome
+Takes around 3m steps to get to a score of 0.95
+Seems like feedforward and LSTM both work the same? Why is this?
+
+### MyWayHome
+
+Trained for 2m steps
+
+|Algorithm|Score|
+|---------|-----|
+|DDQN| 0.95|
+|Dualing DDQN| 0.95 |
+|A2C| 0.65|
+|TRPO|0.8|
+|ARM| 0.95|
+|KDE|0.195|
+
+(read off graph.. only approximate)
+
+I'm very curious how A2C solved mywayhome so well??
+
+### Deadly corridor
+
+Changed the settings very slightly (to make it harder I think)
+Trained on 2m steps.
+
+|Algorithm|Score|
+|---------|-----|
+|Dualing DDQN| 700 |
+|TRPO| 750 |
+|ARM| 650 |
+
+
+
+# Not comparable
+
+## Reinforced Imitation in Heterogeneous Action Space
+
+Used mywayhome with 100% sucess and ~300 steps to the goal.
+Trained on "dense" rewards, not sure what this is.
+
+
+# Custom Maps
 
 ## [2019] From Video Game to Real Robot: The Transfer between Action Spaces
 
 ## [2017] Curiosity-driven exploration by self-supervised prediction
 
-Death Match
+# Death Match
 
 ## [2019] A Model of External Memory for Navigation in Partially Observable Visual Reinforcement Learning Tasks
 
@@ -97,3 +141,4 @@ deathmatch
 # Papers That I could not access
 
 ## [2019] Robot Simulation and Reinforcement Learning Training Platform Based on Distributed Architecture
+
